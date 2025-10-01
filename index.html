@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catchify- Twist Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Catchify - Twist Catching Game</h1>
+    <p>Twist is Hidden in This Game</p>
+
+        <div class="ins-info">
+            Use LEFT and Right Arrows Key to Catch the fruits <br> <p> Don't Let them Touch the Ground </p>
+        </div>
+            <div class="loader" id="preloader" >
+
+                <img src="images/apple.webp" id="appleimg" alt="">
+                <img src="images/orange.jpg" id="orangeimg" alt="">
+                <img src="images/banana.webp" id="bananaimg" alt="">
+                <img src="images/grape.png" id="grapeimg" alt="">
+                <img src="images/strawberry.webp" id="strawberryimg" alt="">
+                <img src="images/kiwi.webp" id="kiwiimg" alt="">
+                <img src="images/basket.jpeg" id="basketimg" alt="">
+                <img src="images/tree.webp" id="treeimg" alt="">
+                <img src="images/cloud.webp" id="cloudimg" alt="">
+
+            </div>
+
+        <div class="gamewrap">
+            <canvas id="canvas" width="600" height="600"> </canvas>
+            <div class="loading-screen" id="loading-screen">
+            <div class="loading-content"> <h2>Loading Game...</h2> <div class="loading-bar">
+                <div class="loading-progress" id="loadingprogress"></div>
+            </div>
+        <p id="loadingtext">Loading Images...</p>
+        </div></div>
+
+        <div class="stats-panel">
+            <div class="stat-box">
+                <span class="stat-lable">Score</span>
+                <span id="scoreNumber">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Lives</span>
+                <span id="livesNumber" class="stat-number">3</span>
+                <span class="heart-emoji"></span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-lable">Level</span>
+                <span id="levelNumber" class="state-number">1</span>
+            </div>
+        </div>
+
+        <div class="game-popup" id="game-popup">
+            <div class="popup-content">
+                <h2 class="over-text">Game Over!</h2>
+                <p class="final-score">Your Score: <span id="finalScoreNumber">0</span></p>
+
+                <button class="restart-button" onclick="startnewgame()">Play Again</button>
+
+            </div>
+        </div>
+
+        <div class="pause-overlay">
+            
+        </div>
+        </div>
+    <div class="content">
+        <p>This is the Temporary text</p>
+        <span>this is text Header</span>
+    </div>
+
+
+    <div class="th"></div>
+    <p>All Rights Are Reserved by me.</p>
+
+    <p>This texth this hgfgfgf dftryytkjkvcvvcfd cdsd</p>
+</body>
+<script src="script.js"></script>
+</html>
+
